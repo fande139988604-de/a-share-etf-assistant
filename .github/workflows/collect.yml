@@ -1,27 +1,8 @@
-name: Collect 14:30 index snapshot
+name: Collect 14:30 index snapshot (Dot cloud trigger)
 on:
-  schedule:
-    # UTC 05:17 = Beijing 13:17; observed delays were 29-55 minutes.
-    # Prepare early then wait for exchange time. Schedule is not an SLA.
-    - cron: '17 5 * * 1-5'
-  workflow_dispatch:
   push:
-    branches: [main]
-    paths:
-      - '.github/workflows/collect.yml'
-      - 'etf_assistant/**'
-      - 'scripts/prepare_publication.py'
-      - 'scripts/render_snapshot.py'
-      - 'scripts/make_openapi.py'
-      - 'scripts/check_delivery.py'
-      - 'scripts/report_collection.py'
-      - 'scripts/collect_market_evidence.py'
-      - 'scripts/build_market_evidence.py'
-      - 'scripts/render_market_evidence.py'
-      - 'config/catalysts.json'
-      - 'schemas/**'
-      - 'requirements.lock.txt'
-      - 'pyproject.toml'
+    branches: ['dot/market-trigger-check']
+    paths: ['.github/dot-market-live.txt']
 permissions:
   contents: write
 concurrency:
@@ -34,6 +15,20 @@ jobs:
     outputs:
       pages_ready: ${{ steps.pages-artifact.outcome == 'success' }}
     steps:
+      - name: Validate same-day cloud trigger and capture window
+        env:
+          PUSH_MESSAGE: ${{ github.event.head_commit.message }}
+        run: |
+          python3 - <<'PY'
+          import datetime as dt
+          import os
+          now = dt.datetime.now(dt.timezone(dt.timedelta(hours=8)))
+          expected = f"Dot market capture {now.date().isoformat()}"
+          if os.environ.get("PUSH_MESSAGE", "").strip() != expected:
+              raise SystemExit("Skip mismatched or stale cloud trigger")
+          if now.weekday() >= 5 or not dt.time(13, 0) <= now.time() <= dt.time(14, 20):
+              raise SystemExit("Skip outside 13:00–14:20 Beijing preflight window")
+          PY
       - uses: actions/checkout@v4
         with:
           ref: ${{ github.event.repository.default_branch }}
