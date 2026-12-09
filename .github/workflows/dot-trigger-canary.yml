@@ -1,0 +1,13 @@
+name: Dot market trigger smoke test
+on:
+  push:
+    branches: ['dot/market-trigger-check']
+    paths: ['.github/workflows/dot-trigger-canary.yml', '.github/dot-market-trigger.txt']
+permissions: {}
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Confirm GitHub connector push triggered Actions
+        run: echo "Market trigger smoke test only; no collection, publication, or deploy."
