@@ -1,6 +1,6 @@
 {
   "schema_version": "market_evidence.v1",
-  "generated_at": "2026-12-17T13:20:55.163803+08:00",
+  "generated_at": "2026-12-17T19:39:16.555874+08:00",
   "timezone": "Asia/Shanghai",
   "scope": [
     "000510",
@@ -212,7 +212,7 @@
           "excerpt_sha256": "1d4e7b4c33576d2550f95fb47928c4c1e438394494513daae8444c519e5dac8b"
         },
         "published_at_precision": "date_only",
-        "review_age_days": 53,
+        "review_age_days": 54,
         "needs_source_recheck": true,
         "date": null,
         "scheduled_at": null,
@@ -241,7 +241,7 @@
           "excerpt_sha256": "1a10a222faa384deafcb31e6837520aa46dfaeafe0b401c53519db8596f5fa2b"
         },
         "published_at_precision": "date_only",
-        "review_age_days": 53,
+        "review_age_days": 54,
         "needs_source_recheck": true,
         "date": null,
         "scheduled_at": null,
