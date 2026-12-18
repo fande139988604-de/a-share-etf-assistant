@@ -8,16 +8,16 @@
 <pre id="snapshot-json">{
   &quot;schema_version&quot;: &quot;1.0&quot;,
   &quot;data_kind&quot;: &quot;live&quot;,
-  &quot;status&quot;: &quot;ok&quot;,
-  &quot;generated_at&quot;: &quot;2026-12-18T14:30:07.621369+08:00&quot;,
+  &quot;status&quot;: &quot;unavailable&quot;,
+  &quot;generated_at&quot;: &quot;2026-12-18T19:16:00.038715+08:00&quot;,
   &quot;timezone&quot;: &quot;Asia/Shanghai&quot;,
   &quot;target_at&quot;: &quot;2026-12-18T14:30:00+08:00&quot;,
   &quot;max_age_seconds&quot;: 300,
-  &quot;live_usable_at_collection&quot;: true,
-  &quot;expires_at&quot;: &quot;2026-12-18T14:35:00+08:00&quot;,
+  &quot;live_usable_at_collection&quot;: false,
+  &quot;expires_at&quot;: null,
   &quot;trading_day&quot;: {
     &quot;source&quot;: &quot;akshare.tool_trade_date_hist_sina&quot;,
-    &quot;checked_at&quot;: &quot;2026-12-18T13:21:03.506406+08:00&quot;,
+    &quot;checked_at&quot;: &quot;2026-12-18T19:15:59.950879+08:00&quot;,
     &quot;date&quot;: &quot;2026-12-18&quot;,
     &quot;is_trading_day&quot;: true,
     &quot;coverage_start&quot;: &quot;1990-12-19&quot;,
@@ -29,76 +29,66 @@
       &quot;canonical_code&quot;: &quot;000510&quot;,
       &quot;canonical_name&quot;: &quot;中证A500&quot;,
       &quot;instrument_type&quot;: &quot;index&quot;,
-      &quot;status&quot;: &quot;ok&quot;,
-      &quot;valid_at_collection&quot;: true,
-      &quot;identity_verified&quot;: true,
+      &quot;status&quot;: &quot;collection_deadline_exceeded&quot;,
+      &quot;valid_at_collection&quot;: false,
+      &quot;identity_verified&quot;: false,
       &quot;source&quot;: {
         &quot;provider&quot;: &quot;eastmoney&quot;,
         &quot;interface&quot;: &quot;akshare.index_zh_a_hist_min_em&quot;,
-        &quot;secid&quot;: &quot;1.000510&quot;,
-        &quot;response_code&quot;: &quot;000510&quot;,
-        &quot;response_name&quot;: &quot;中证A500&quot;,
-        &quot;identity_origin&quot;: &quot;same_minute_response&quot;,
-        &quot;response_sha256&quot;: &quot;a799ef2bd27327e91d1e01611241506f44ebd4c3e9fa49783da1dad020c6b324&quot;,
-        &quot;received_at&quot;: &quot;2026-12-18T14:30:04.191587+08:00&quot;,
-        &quot;period_minutes&quot;: 1,
-        &quot;transport&quot;: &quot;curl_cffi_chrome&quot;,
+        &quot;secid&quot;: null,
+        &quot;response_code&quot;: null,
+        &quot;response_name&quot;: null,
+        &quot;identity_origin&quot;: null,
+        &quot;response_sha256&quot;: null,
+        &quot;received_at&quot;: &quot;2026-12-18T19:16:00.038513+08:00&quot;,
+        &quot;period_minutes&quot;: null,
+        &quot;transport&quot;: null,
         &quot;timestamp_kind&quot;: &quot;source_minute_bar_time&quot;,
-        &quot;timestamp_timezone&quot;: &quot;Asia/Shanghai&quot;,
-        &quot;excluded_incomplete_bar&quot;: {
-          &quot;timestamp&quot;: &quot;2026-12-18T14:31:00+08:00&quot;,
-          &quot;reason&quot;: &quot;next_minute_in_progress_at_receipt&quot;
-        }
+        &quot;timestamp_timezone&quot;: &quot;Asia/Shanghai&quot;
       },
-      &quot;source_timestamp&quot;: &quot;2026-12-18T14:30:00+08:00&quot;,
-      &quot;age_seconds&quot;: 7.621369,
-      &quot;expires_at&quot;: &quot;2026-12-18T14:35:00+08:00&quot;,
-      &quot;quote&quot;: {
-        &quot;close&quot;: 4794.47,
-        &quot;unit&quot;: &quot;index_points&quot;
-      },
-      &quot;reasons&quot;: []
+      &quot;source_timestamp&quot;: null,
+      &quot;age_seconds&quot;: null,
+      &quot;expires_at&quot;: null,
+      &quot;quote&quot;: null,
+      &quot;reasons&quot;: [
+        &quot;collection_deadline_exceeded&quot;
+      ]
     },
     {
       &quot;canonical_code&quot;: &quot;399673&quot;,
       &quot;canonical_name&quot;: &quot;创业板50&quot;,
       &quot;instrument_type&quot;: &quot;index&quot;,
-      &quot;status&quot;: &quot;ok&quot;,
-      &quot;valid_at_collection&quot;: true,
-      &quot;identity_verified&quot;: true,
+      &quot;status&quot;: &quot;collection_deadline_exceeded&quot;,
+      &quot;valid_at_collection&quot;: false,
+      &quot;identity_verified&quot;: false,
       &quot;source&quot;: {
         &quot;provider&quot;: &quot;eastmoney&quot;,
         &quot;interface&quot;: &quot;akshare.index_zh_a_hist_min_em&quot;,
-        &quot;secid&quot;: &quot;0.399673&quot;,
-        &quot;response_code&quot;: &quot;399673&quot;,
-        &quot;response_name&quot;: &quot;创业板50&quot;,
-        &quot;identity_origin&quot;: &quot;same_minute_response&quot;,
-        &quot;response_sha256&quot;: &quot;e708852576406cf1b84066dfa91a7bc11a32a9e2a54c240b80b723f6cbe80b4f&quot;,
-        &quot;received_at&quot;: &quot;2026-12-18T14:30:07.500708+08:00&quot;,
-        &quot;period_minutes&quot;: 1,
-        &quot;transport&quot;: &quot;curl_cffi_chrome&quot;,
+        &quot;secid&quot;: null,
+        &quot;response_code&quot;: null,
+        &quot;response_name&quot;: null,
+        &quot;identity_origin&quot;: null,
+        &quot;response_sha256&quot;: null,
+        &quot;received_at&quot;: &quot;2026-12-18T19:16:00.038608+08:00&quot;,
+        &quot;period_minutes&quot;: null,
+        &quot;transport&quot;: null,
         &quot;timestamp_kind&quot;: &quot;source_minute_bar_time&quot;,
-        &quot;timestamp_timezone&quot;: &quot;Asia/Shanghai&quot;,
-        &quot;excluded_incomplete_bar&quot;: {
-          &quot;timestamp&quot;: &quot;2026-12-18T14:31:00+08:00&quot;,
-          &quot;reason&quot;: &quot;next_minute_in_progress_at_receipt&quot;
-        }
+        &quot;timestamp_timezone&quot;: &quot;Asia/Shanghai&quot;
       },
-      &quot;source_timestamp&quot;: &quot;2026-12-18T14:30:00+08:00&quot;,
-      &quot;age_seconds&quot;: 7.621369,
-      &quot;expires_at&quot;: &quot;2026-12-18T14:35:00+08:00&quot;,
-      &quot;quote&quot;: {
-        &quot;close&quot;: 2306.9,
-        &quot;unit&quot;: &quot;index_points&quot;
-      },
-      &quot;reasons&quot;: []
+      &quot;source_timestamp&quot;: null,
+      &quot;age_seconds&quot;: null,
+      &quot;expires_at&quot;: null,
+      &quot;quote&quot;: null,
+      &quot;reasons&quot;: [
+        &quot;collection_deadline_exceeded&quot;
+      ]
     }
   ],
   &quot;consumer_rule&quot;: &quot;Recheck date, identity, source_timestamp, expires_at and age&lt;=300 seconds at READ time. Collection validity does not imply current freshness.&quot;,
   &quot;signal&quot;: null,
   &quot;risk_analysis&quot;: {
     &quot;method&quot;: &quot;intraday_close_rules_v1&quot;,
-    &quot;status&quot;: &quot;ok&quot;,
+    &quot;status&quot;: &quot;unavailable&quot;,
     &quot;scope&quot;: &quot;two_indices_intraday_close_observations&quot;,
     &quot;backtested&quot;: false,
     &quot;sell_order&quot;: null,
@@ -130,60 +120,37 @@
       {
         &quot;canonical_code&quot;: &quot;000510&quot;,
         &quot;canonical_name&quot;: &quot;中证A500&quot;,
-        &quot;status&quot;: &quot;ok&quot;,
-        &quot;level&quot;: &quot;watch&quot;,
-        &quot;as_of&quot;: &quot;2026-12-18T14:30:00+08:00&quot;,
-        &quot;expires_at&quot;: &quot;2026-12-18T14:35:00+08:00&quot;,
-        &quot;metrics&quot;: {
-          &quot;drawdown_from_sampled_peak_pct&quot;: 1.2013757091310806,
-          &quot;return_20m_pct&quot;: -0.05628318362701501,
-          &quot;below_morning_sampled_low_pct&quot;: 0.4873442024097341,
-          &quot;current_close&quot;: 4794.47,
-          &quot;sampled_peak_close&quot;: 4852.77,
-          &quot;morning_sampled_low_close&quot;: 4817.95,
-          &quot;reference_20m_close&quot;: 4797.17,
-          &quot;reference_20m_timestamp&quot;: &quot;2026-12-18T14:10:00+08:00&quot;,
-          &quot;sample_count&quot;: 211,
-          &quot;bar_period_minutes&quot;: 1
-        },
-        &quot;triggers&quot;: [
-          &quot;morning_low_break&quot;
-        ],
-        &quot;reasons&quot;: []
+        &quot;status&quot;: &quot;unavailable&quot;,
+        &quot;level&quot;: &quot;unavailable&quot;,
+        &quot;as_of&quot;: null,
+        &quot;expires_at&quot;: null,
+        &quot;metrics&quot;: null,
+        &quot;triggers&quot;: [],
+        &quot;reasons&quot;: [
+          &quot;fresh_snapshot_required&quot;
+        ]
       },
       {
         &quot;canonical_code&quot;: &quot;399673&quot;,
         &quot;canonical_name&quot;: &quot;创业板50&quot;,
-        &quot;status&quot;: &quot;ok&quot;,
-        &quot;level&quot;: &quot;elevated&quot;,
-        &quot;as_of&quot;: &quot;2026-12-18T14:30:00+08:00&quot;,
-        &quot;expires_at&quot;: &quot;2026-12-18T14:35:00+08:00&quot;,
-        &quot;metrics&quot;: {
-          &quot;drawdown_from_sampled_peak_pct&quot;: 2.696934419868069,
-          &quot;return_20m_pct&quot;: -0.16920473773265332,
-          &quot;below_morning_sampled_low_pct&quot;: 0.9403984884919336,
-          &quot;current_close&quot;: 2306.9,
-          &quot;sampled_peak_close&quot;: 2370.84,
-          &quot;morning_sampled_low_close&quot;: 2328.8,
-          &quot;reference_20m_close&quot;: 2310.81,
-          &quot;reference_20m_timestamp&quot;: &quot;2026-12-18T14:10:00+08:00&quot;,
-          &quot;sample_count&quot;: 211,
-          &quot;bar_period_minutes&quot;: 1
-        },
-        &quot;triggers&quot;: [
-          &quot;peak_drawdown&quot;,
-          &quot;morning_low_break&quot;
-        ],
-        &quot;reasons&quot;: []
+        &quot;status&quot;: &quot;unavailable&quot;,
+        &quot;level&quot;: &quot;unavailable&quot;,
+        &quot;as_of&quot;: null,
+        &quot;expires_at&quot;: null,
+        &quot;metrics&quot;: null,
+        &quot;triggers&quot;: [],
+        &quot;reasons&quot;: [
+          &quot;fresh_snapshot_required&quot;
+        ]
       }
     ],
     &quot;consumer_rule&quot;: &quot;Use only after the snapshot passes the independent read-time freshness gate; unavailable is not no_trigger; no_trigger does not mean safe.&quot;
   },
   &quot;collection&quot;: {
-    &quot;started_at&quot;: &quot;2026-12-18T13:21:02.822136+08:00&quot;,
+    &quot;started_at&quot;: &quot;2026-12-18T19:15:59.334592+08:00&quot;,
     &quot;capture_deadline&quot;: &quot;2026-12-18T14:32:00+08:00&quot;,
     &quot;attempt_count&quot;: 1,
-    &quot;schedule_late&quot;: false
+    &quot;schedule_late&quot;: true
   }
 }</pre>
 </body></html>
