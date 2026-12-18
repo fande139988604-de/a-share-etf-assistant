@@ -1,6 +1,6 @@
 {
   "schema_version": "market_evidence.v1",
-  "generated_at": "2026-12-17T19:39:16.555874+08:00",
+  "generated_at": "2026-12-18T13:21:02.716294+08:00",
   "timezone": "Asia/Shanghai",
   "scope": [
     "000510",
@@ -10,7 +10,7 @@
   "formal_risk_source": "latest.json_only_after_complete_read_time_validation",
   "formal_risk_substitute": false,
   "personal_data_collected": false,
-  "previous_trading_day": "2026-12-16",
+  "previous_trading_day": "2026-12-17",
   "indices": [
     {
       "code": "000510",
