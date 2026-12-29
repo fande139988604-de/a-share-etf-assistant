@@ -1,16 +1,16 @@
 {
   "schema_version": "1.0",
   "data_kind": "live",
-  "status": "ok",
-  "generated_at": "2026-12-29T14:30:03.918519+08:00",
+  "status": "unavailable",
+  "generated_at": "2026-12-29T21:29:24.601590+08:00",
   "timezone": "Asia/Shanghai",
   "target_at": "2026-12-29T14:30:00+08:00",
   "max_age_seconds": 300,
-  "live_usable_at_collection": true,
-  "expires_at": "2026-12-29T14:35:00+08:00",
+  "live_usable_at_collection": false,
+  "expires_at": null,
   "trading_day": {
     "source": "akshare.tool_trade_date_hist_sina",
-    "checked_at": "2026-12-29T13:19:05.853390+08:00",
+    "checked_at": "2026-12-29T21:29:24.500805+08:00",
     "date": "2026-12-29",
     "is_trading_day": true,
     "coverage_start": "1990-12-19",
@@ -22,76 +22,66 @@
       "canonical_code": "000510",
       "canonical_name": "中证A500",
       "instrument_type": "index",
-      "status": "ok",
-      "valid_at_collection": true,
-      "identity_verified": true,
+      "status": "collection_deadline_exceeded",
+      "valid_at_collection": false,
+      "identity_verified": false,
       "source": {
         "provider": "eastmoney",
         "interface": "akshare.index_zh_a_hist_min_em",
-        "secid": "1.000510",
-        "response_code": "000510",
-        "response_name": "中证A500",
-        "identity_origin": "same_minute_response",
-        "response_sha256": "1c7a0b45acd1262253580dba03c941062b8d91745d706d91149a5075b378b4fc",
-        "received_at": "2026-12-29T14:30:02.674772+08:00",
-        "period_minutes": 1,
-        "transport": "curl_cffi_chrome",
+        "secid": null,
+        "response_code": null,
+        "response_name": null,
+        "identity_origin": null,
+        "response_sha256": null,
+        "received_at": "2026-12-29T21:29:24.601365+08:00",
+        "period_minutes": null,
+        "transport": null,
         "timestamp_kind": "source_minute_bar_time",
-        "timestamp_timezone": "Asia/Shanghai",
-        "excluded_incomplete_bar": {
-          "timestamp": "2026-12-29T14:31:00+08:00",
-          "reason": "next_minute_in_progress_at_receipt"
-        }
+        "timestamp_timezone": "Asia/Shanghai"
       },
-      "source_timestamp": "2026-12-29T14:30:00+08:00",
-      "age_seconds": 3.918519,
-      "expires_at": "2026-12-29T14:35:00+08:00",
-      "quote": {
-        "close": 4693.27,
-        "unit": "index_points"
-      },
-      "reasons": []
+      "source_timestamp": null,
+      "age_seconds": null,
+      "expires_at": null,
+      "quote": null,
+      "reasons": [
+        "collection_deadline_exceeded"
+      ]
     },
     {
       "canonical_code": "399673",
       "canonical_name": "创业板50",
       "instrument_type": "index",
-      "status": "ok",
-      "valid_at_collection": true,
-      "identity_verified": true,
+      "status": "collection_deadline_exceeded",
+      "valid_at_collection": false,
+      "identity_verified": false,
       "source": {
         "provider": "eastmoney",
         "interface": "akshare.index_zh_a_hist_min_em",
-        "secid": "0.399673",
-        "response_code": "399673",
-        "response_name": "创业板50",
-        "identity_origin": "same_minute_response",
-        "response_sha256": "db5df7d3f070d4c8c1cee7d67cd27d6d764e488e4cbe9de1bbe1651e99ec19b7",
-        "received_at": "2026-12-29T14:30:03.805875+08:00",
-        "period_minutes": 1,
-        "transport": "curl_cffi_chrome",
+        "secid": null,
+        "response_code": null,
+        "response_name": null,
+        "identity_origin": null,
+        "response_sha256": null,
+        "received_at": "2026-12-29T21:29:24.601487+08:00",
+        "period_minutes": null,
+        "transport": null,
         "timestamp_kind": "source_minute_bar_time",
-        "timestamp_timezone": "Asia/Shanghai",
-        "excluded_incomplete_bar": {
-          "timestamp": "2026-12-29T14:31:00+08:00",
-          "reason": "next_minute_in_progress_at_receipt"
-        }
+        "timestamp_timezone": "Asia/Shanghai"
       },
-      "source_timestamp": "2026-12-29T14:30:00+08:00",
-      "age_seconds": 3.918519,
-      "expires_at": "2026-12-29T14:35:00+08:00",
-      "quote": {
-        "close": 2139.22,
-        "unit": "index_points"
-      },
-      "reasons": []
+      "source_timestamp": null,
+      "age_seconds": null,
+      "expires_at": null,
+      "quote": null,
+      "reasons": [
+        "collection_deadline_exceeded"
+      ]
     }
   ],
   "consumer_rule": "Recheck date, identity, source_timestamp, expires_at and age<=300 seconds at READ time. Collection validity does not imply current freshness.",
   "signal": null,
   "risk_analysis": {
     "method": "intraday_close_rules_v1",
-    "status": "ok",
+    "status": "unavailable",
     "scope": "two_indices_intraday_close_observations",
     "backtested": false,
     "sell_order": null,
@@ -123,54 +113,36 @@
       {
         "canonical_code": "000510",
         "canonical_name": "中证A500",
-        "status": "ok",
-        "level": "no_trigger",
-        "as_of": "2026-12-29T14:30:00+08:00",
-        "expires_at": "2026-12-29T14:35:00+08:00",
-        "metrics": {
-          "drawdown_from_sampled_peak_pct": 0.3342528472014217,
-          "return_20m_pct": 0.08295339682431457,
-          "below_morning_sampled_low_pct": -0.5490997591930835,
-          "current_close": 4693.27,
-          "sampled_peak_close": 4709.01,
-          "morning_sampled_low_close": 4667.64,
-          "reference_20m_close": 4689.38,
-          "reference_20m_timestamp": "2026-12-29T14:10:00+08:00",
-          "sample_count": 211,
-          "bar_period_minutes": 1
-        },
+        "status": "unavailable",
+        "level": "unavailable",
+        "as_of": null,
+        "expires_at": null,
+        "metrics": null,
         "triggers": [],
-        "reasons": []
+        "reasons": [
+          "fresh_snapshot_required"
+        ]
       },
       {
         "canonical_code": "399673",
         "canonical_name": "创业板50",
-        "status": "ok",
-        "level": "no_trigger",
-        "as_of": "2026-12-29T14:30:00+08:00",
-        "expires_at": "2026-12-29T14:35:00+08:00",
-        "metrics": {
-          "drawdown_from_sampled_peak_pct": 1.4366015481017458,
-          "return_20m_pct": 0.13246645041400384,
-          "below_morning_sampled_low_pct": -0.8737722156467731,
-          "current_close": 2139.22,
-          "sampled_peak_close": 2170.4,
-          "morning_sampled_low_close": 2120.69,
-          "reference_20m_close": 2136.39,
-          "reference_20m_timestamp": "2026-12-29T14:10:00+08:00",
-          "sample_count": 211,
-          "bar_period_minutes": 1
-        },
+        "status": "unavailable",
+        "level": "unavailable",
+        "as_of": null,
+        "expires_at": null,
+        "metrics": null,
         "triggers": [],
-        "reasons": []
+        "reasons": [
+          "fresh_snapshot_required"
+        ]
       }
     ],
     "consumer_rule": "Use only after the snapshot passes the independent read-time freshness gate; unavailable is not no_trigger; no_trigger does not mean safe."
   },
   "collection": {
-    "started_at": "2026-12-29T13:19:05.127864+08:00",
+    "started_at": "2026-12-29T21:29:23.753370+08:00",
     "capture_deadline": "2026-12-29T14:32:00+08:00",
     "attempt_count": 1,
-    "schedule_late": false
+    "schedule_late": true
   }
 }
