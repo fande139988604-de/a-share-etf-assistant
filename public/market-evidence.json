@@ -1,6 +1,6 @@
 {
   "schema_version": "market_evidence.v1",
-  "generated_at": "2026-12-30T20:47:30.133290+08:00",
+  "generated_at": "2026-12-31T13:18:51.424738+08:00",
   "timezone": "Asia/Shanghai",
   "scope": [
     "000510",
@@ -10,27 +10,85 @@
   "formal_risk_source": "latest.json_only_after_complete_read_time_validation",
   "formal_risk_substitute": false,
   "personal_data_collected": false,
-  "previous_trading_day": "2026-12-29",
+  "previous_trading_day": "2026-12-30",
   "indices": [
     {
       "code": "000510",
       "name": "中证A500",
-      "status": "unavailable",
-      "metrics": null,
-      "supporting_evidence": [],
+      "status": "available",
+      "metrics": {
+        "date": "2026-12-30",
+        "source_timestamp": "2026-12-30T15:00:00+08:00",
+        "close": 4727.97,
+        "high": 4741.77,
+        "low": 4674.72,
+        "volume": 221731813.0,
+        "amount": 447251608325.8,
+        "volume_unit": "provider_reported_volume",
+        "amount_unit": "CNY",
+        "intraday_range_pct": 1.4343105041585424,
+        "return_1d_pct": 0.8153987542993013,
+        "volume_vs_previous_ratio": 1.1079199494433274,
+        "return_5_sessions_pct": 0.15485122842993082,
+        "prior_close": 4689.73,
+        "prior_low": 4667.48,
+        "prior_high": 4709.48
+      },
+      "supporting_evidence": [
+        {
+          "fact": "completed_session_close_return",
+          "value_pct": 0.8153987542993013,
+          "date": "2026-12-30",
+          "source_id": "eastmoney.daily.000510.96b127e6851459d1546d",
+          "interpretation": "price_observation_not_proof_of_bottom"
+        },
+        {
+          "fact": "low_holds_prior_session_low",
+          "value": true,
+          "date": "2026-12-30",
+          "source_id": "eastmoney.daily.000510.96b127e6851459d1546d"
+        }
+      ],
       "opposing_evidence": [],
-      "confidence": "insufficient",
-      "thesis_status": "untested",
+      "confidence": "limited",
+      "thesis_status": "watch_evidence_incomplete",
       "falsifier": "后续收盘再破前低或低点持续下移，且成长/广度未改善",
       "next_proof": "下个完成交易日的低点、收盘、量能，以及同口径广度和前一交易日ETF净申购",
+      "source": {
+        "source_id": "eastmoney.daily.000510.96b127e6851459d1546d",
+        "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.000510&klt=101&fqt=0&beg=20260614&end=20261231&lmt=120&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
+        "provider": "eastmoney",
+        "received_at": "2026-12-31T13:18:51.087658+08:00",
+        "source_timestamp": "2026-12-30T15:00:00+08:00",
+        "response_sha256": "96b127e6851459d1546d48135129bb36082d3aa47b7b25e117d36c02716d30c3",
+        "http_status": 200,
+        "transport": "requests",
+        "identity_verified": true,
+        "source_code": "000510",
+        "source_name": "中证A500",
+        "identity_origin": "same_daily_response",
+        "secid": "1.000510",
+        "status": "ok",
+        "timestamp_timezone": "Asia/Shanghai",
+        "timestamp_kind": "completed_daily_bar_exchange_close",
+        "volume_unit": "provider_reported_volume",
+        "amount_unit": "CNY",
+        "decision_cutoff": "2026-12-31T13:18:49.923042+08:00",
+        "limitations": [
+          "Volume is retained in the provider's original convention; no unverified conversion to shares or ETF subscriptions is applied.",
+          "A completed daily bar does not establish intraday market breadth or formal 14:30 risk."
+        ]
+      },
+      "history_records": 313,
+      "latest_session_is_previous_trading_day": true,
       "scenarios": {
         "method": "conditional_observation_no_probability_or_price_target",
-        "observed_completed_session": null,
+        "observed_completed_session": "2026-12-30",
         "checks": {
-          "close_holds_prior_close": null,
-          "low_holds_prior_low": null,
-          "close_breaks_prior_low": null,
-          "growth_not_underperforming": null
+          "close_holds_prior_close": true,
+          "low_holds_prior_low": true,
+          "close_breaks_prior_low": false,
+          "growth_not_underperforming": false
         },
         "cases": [
           {
@@ -70,14 +128,14 @@
         "sensitivity": [
           {
             "driver": "close_vs_prior_close",
-            "observed": null,
-            "reference": null,
+            "observed": 4727.97,
+            "reference": 4689.73,
             "reference_origin": "verified_completed_daily_bar",
             "effect": "能否守住前收改变企稳证据方向"
           },
           {
             "driver": "growth_minus_a500_return_pp",
-            "observed": null,
+            "observed": -1.1247590047782863,
             "reference": 0,
             "reference_origin": "equality_of_same_session_returns",
             "effect": "正负号改变成长相对强弱判断；A500只是宽基代理，不是纯大盘指数"
@@ -88,22 +146,80 @@
     {
       "code": "399673",
       "name": "创业板50",
-      "status": "unavailable",
-      "metrics": null,
+      "status": "available",
+      "metrics": {
+        "date": "2026-12-30",
+        "source_timestamp": "2026-12-30T15:00:00+08:00",
+        "close": 2133.28,
+        "high": 2155.56,
+        "low": 2111.2,
+        "volume": 14932518.0,
+        "amount": 88041437308.98,
+        "volume_unit": "provider_reported_volume",
+        "amount_unit": "CNY",
+        "intraday_range_pct": 2.1011746873815795,
+        "return_1d_pct": -0.30936025047898497,
+        "volume_vs_previous_ratio": 1.0598943010015272,
+        "return_5_sessions_pct": -1.818399385122338,
+        "prior_close": 2139.9,
+        "prior_low": 2120.22,
+        "prior_high": 2170.84
+      },
       "supporting_evidence": [],
-      "opposing_evidence": [],
-      "confidence": "insufficient",
-      "thesis_status": "untested",
+      "opposing_evidence": [
+        {
+          "fact": "completed_session_close_return",
+          "value_pct": -0.30936025047898497,
+          "date": "2026-12-30",
+          "source_id": "eastmoney.daily.399673.cdef153b04b8a3c6baa4",
+          "interpretation": "price_observation_not_proof_of_bottom"
+        },
+        {
+          "fact": "low_holds_prior_session_low",
+          "value": false,
+          "date": "2026-12-30",
+          "source_id": "eastmoney.daily.399673.cdef153b04b8a3c6baa4"
+        }
+      ],
+      "confidence": "limited",
+      "thesis_status": "watch_evidence_incomplete",
       "falsifier": "后续收盘再破前低或低点持续下移，且成长/广度未改善",
       "next_proof": "下个完成交易日的低点、收盘、量能，以及同口径广度和前一交易日ETF净申购",
+      "source": {
+        "source_id": "eastmoney.daily.399673.cdef153b04b8a3c6baa4",
+        "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.399673&klt=101&fqt=0&beg=20260614&end=20261231&lmt=120&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
+        "provider": "eastmoney",
+        "received_at": "2026-12-31T13:18:51.187621+08:00",
+        "source_timestamp": "2026-12-30T15:00:00+08:00",
+        "response_sha256": "cdef153b04b8a3c6baa492f83be7b797d707375a7d9c677f952c568d7ce09ed5",
+        "http_status": 200,
+        "transport": "requests",
+        "identity_verified": true,
+        "source_code": "399673",
+        "source_name": "创业板50",
+        "identity_origin": "same_daily_response",
+        "secid": "0.399673",
+        "status": "ok",
+        "timestamp_timezone": "Asia/Shanghai",
+        "timestamp_kind": "completed_daily_bar_exchange_close",
+        "volume_unit": "provider_reported_volume",
+        "amount_unit": "CNY",
+        "decision_cutoff": "2026-12-31T13:18:49.923042+08:00",
+        "limitations": [
+          "Volume is retained in the provider's original convention; no unverified conversion to shares or ETF subscriptions is applied.",
+          "A completed daily bar does not establish intraday market breadth or formal 14:30 risk."
+        ]
+      },
+      "history_records": 315,
+      "latest_session_is_previous_trading_day": true,
       "scenarios": {
         "method": "conditional_observation_no_probability_or_price_target",
-        "observed_completed_session": null,
+        "observed_completed_session": "2026-12-30",
         "checks": {
-          "close_holds_prior_close": null,
-          "low_holds_prior_low": null,
-          "close_breaks_prior_low": null,
-          "growth_not_underperforming": null
+          "close_holds_prior_close": false,
+          "low_holds_prior_low": false,
+          "close_breaks_prior_low": false,
+          "growth_not_underperforming": false
         },
         "cases": [
           {
@@ -143,14 +259,14 @@
         "sensitivity": [
           {
             "driver": "close_vs_prior_close",
-            "observed": null,
-            "reference": null,
+            "observed": 2133.28,
+            "reference": 2139.9,
             "reference_origin": "verified_completed_daily_bar",
             "effect": "能否守住前收改变企稳证据方向"
           },
           {
             "driver": "growth_minus_a500_return_pp",
-            "observed": null,
+            "observed": -1.1247590047782863,
             "reference": 0,
             "reference_origin": "equality_of_same_session_returns",
             "effect": "正负号改变成长相对强弱判断；A500只是宽基代理，不是纯大盘指数"
@@ -159,10 +275,59 @@
       }
     }
   ],
-  "sources": [],
+  "sources": [
+    {
+      "source_id": "eastmoney.daily.000510.96b127e6851459d1546d",
+      "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.000510&klt=101&fqt=0&beg=20260614&end=20261231&lmt=120&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
+      "provider": "eastmoney",
+      "received_at": "2026-12-31T13:18:51.087658+08:00",
+      "source_timestamp": "2026-12-30T15:00:00+08:00",
+      "response_sha256": "96b127e6851459d1546d48135129bb36082d3aa47b7b25e117d36c02716d30c3",
+      "http_status": 200,
+      "transport": "requests",
+      "identity_verified": true,
+      "source_code": "000510",
+      "source_name": "中证A500",
+      "identity_origin": "same_daily_response",
+      "secid": "1.000510",
+      "status": "ok",
+      "timestamp_timezone": "Asia/Shanghai",
+      "timestamp_kind": "completed_daily_bar_exchange_close",
+      "volume_unit": "provider_reported_volume",
+      "amount_unit": "CNY",
+      "decision_cutoff": "2026-12-31T13:18:49.923042+08:00",
+      "limitations": [
+        "Volume is retained in the provider's original convention; no unverified conversion to shares or ETF subscriptions is applied.",
+        "A completed daily bar does not establish intraday market breadth or formal 14:30 risk."
+      ]
+    },
+    {
+      "source_id": "eastmoney.daily.399673.cdef153b04b8a3c6baa4",
+      "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.399673&klt=101&fqt=0&beg=20260614&end=20261231&lmt=120&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61",
+      "provider": "eastmoney",
+      "received_at": "2026-12-31T13:18:51.187621+08:00",
+      "source_timestamp": "2026-12-30T15:00:00+08:00",
+      "response_sha256": "cdef153b04b8a3c6baa492f83be7b797d707375a7d9c677f952c568d7ce09ed5",
+      "http_status": 200,
+      "transport": "requests",
+      "identity_verified": true,
+      "source_code": "399673",
+      "source_name": "创业板50",
+      "identity_origin": "same_daily_response",
+      "secid": "0.399673",
+      "status": "ok",
+      "timestamp_timezone": "Asia/Shanghai",
+      "timestamp_kind": "completed_daily_bar_exchange_close",
+      "volume_unit": "provider_reported_volume",
+      "amount_unit": "CNY",
+      "decision_cutoff": "2026-12-31T13:18:49.923042+08:00",
+      "limitations": [
+        "Volume is retained in the provider's original convention; no unverified conversion to shares or ETF subscriptions is applied.",
+        "A completed daily bar does not establish intraday market breadth or formal 14:30 risk."
+      ]
+    }
+  ],
   "gaps": [
-    "000510:completed_daily_evidence_unavailable",
-    "399673:completed_daily_evidence_unavailable",
     "breadth:No validated full-market breadth source with defined universe was available.",
     "etf_flows:No verified previous-trading-day broad ETF net-subscription source; turnover and capital-flow estimates are not subscriptions."
   ],
@@ -174,11 +339,11 @@
     "causality": "ETF flows cannot identify buyers or prove a market bottom"
   },
   "relative_performance": {
-    "status": "unavailable",
-    "growth_minus_broad_market_pp": null,
+    "status": "available",
+    "growth_minus_broad_market_pp": -1.1247590047782863,
     "growth_code": "399673",
     "broad_market_proxy_code": "000510",
-    "date": null
+    "date": "2026-12-30"
   },
   "breadth": {
     "status": "unavailable",
@@ -254,5 +419,5 @@
     ],
     "rule": "Confirmed dates require a reviewed official source; windows remain windows; no invented policy dates"
   },
-  "status": "unavailable"
+  "status": "available_with_gaps"
 }
